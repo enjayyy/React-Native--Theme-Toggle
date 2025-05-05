@@ -1,6 +1,5 @@
 # BOTTOM TAB NAVIGATOR WITH THEME SWITCH FUNCTIONALITY
 
-## 11065950, OJI NANA AKPAABE-ADESSA
 
 This project demonstrates the implementation of a React Native application with bottom tab navigation, a light/dark theme switcher, and custom components to closely match a provided UI design. The application contains two main screens: HomeScreen and SettingsScreen, with CardScreen and StatisticsScreen on addition.
 
